@@ -1,0 +1,29 @@
+// DTList resources
+#pragma code_page(65001)
+101 ICON "dt.ico"
+1 24 "app.manifest"
+1 VERSIONINFO
+FILEVERSION 1,2,0,0
+PRODUCTVERSION 1,2,0,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "080404B0"
+  BEGIN
+   VALUE "FileDescription", "DT清单"
+   VALUE "FileVersion", "1.2.0"
+   VALUE "InternalName", "DTList"
+   VALUE "OriginalFilename", "DT清单.exe"
+   VALUE "ProductName", "DT清单"
+   VALUE "ProductVersion", "1.2.0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x0804, 1200
+ END
+END

@@ -1,0 +1,69 @@
+<svg width="1600" height="490" viewBox="0 0 1600 490" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="a" x2="0" y2="1">
+      <stop stop-color="#b6d7cc"/>
+      <stop offset="1" stop-color="#e1ede3"/>
+    </linearGradient>
+    <linearGradient id="b" x2="0" y2="1">
+      <stop stop-color="#88bcae"/>
+      <stop offset="1" stop-color="#b7d9c7"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#d5e8dc"/>
+      <stop offset=".85" stop-color="#87c6b8"/>
+    </linearGradient>
+    <linearGradient id="c" x2="0" y2="1">
+      <stop stop-color="#549b8f"/>
+      <stop offset="1" stop-color="#6cae9e"/>
+    </linearGradient>
+    <linearGradient id="d" x2=".6" y2="1">
+      <stop stop-color="#328579"/>
+      <stop offset="1" stop-color="#1e6a61"/>
+    </linearGradient>
+    <path id="tree" d="M0 0l-2 0v-8h-13l9-13-7 1 8-14-5 2 7-15-4 1L0-67l7 21-4-1 7 15-5-2 8 14-7-1 9 13H2v8z"/>
+    <g id="grove">
+      <use href="#tree" transform="translate(-18 4) scale(.51)"/>
+      <use href="#tree" transform="translate(-7 2) scale(.78)"/>
+      <use href="#tree" transform="translate(7 3) scale(.52)"/>
+      <use href="#tree" transform="translate(18) scale(.89)"/>
+      <use href="#tree" transform="translate(34 5) scale(.61)"/>
+    </g>
+  </defs>
+  <path fill="url(#a)" d="M0 332C125 290 169 374 319 347S508 293 604 309Q656 311 735 274C840 225 859 257 938 232S1096 156 1226 179 1443 96 1600 118V490H0Z"/>
+  <path fill="url(#b)" d="M0 347C108 354 124 383 231 371S383 365 512 365C668 364 712 268 769 291 886 340 972 226 1076 235S1210 197 1337 201 1521 129 1600 151V490H0Z"/>
+  <path fill="url(#c)" d="M655 389C764 368 787 317 889 319 969 321 986 253 1116 271S1319 218 1371 221 1515 161 1600 176V490H744Z"/>
+  <path fill="url(#lake)" d="M0 372H1600V490H0Z"/>
+  <g stroke-linecap="round" stroke="#fff8d6" opacity=".68">
+    <path d="M708 376h145m-118 6h86m-151 10h28m26 2h64m4 0h40m-87 7h55m-123 17h99m47 9h32m-113 13h34" stroke-width="3"/>
+    <path d="M523 382h72m-34 9h105m192 4h92m-308 12h27m112 6h72m-209 18h56" stroke-width="2"/>
+  </g>
+  <path fill="#65a99a" d="M0 304C87 299 139 382 304 361S476 327 551 363Q569 375 622 383L0 390Z"/>
+  <path fill="#569e92" d="M1600 190C1476 202 1453 255 1327 246S1138 294 1056 293 966 363 816 382L1600 392Z"/>
+  <g fill="#41897e">
+    <path d="M0 332C99 332 204 420 347 388Q446 363 547 395L610 407H0Z"/>
+    <use href="#grove" transform="translate(395 386) scale(.60)"/><use href="#grove" transform="translate(459 384) scale(.40)"/>
+    <use href="#grove" transform="translate(103 368) scale(1.04)"/><use href="#grove" transform="translate(160 385) scale(.71)"/>
+  </g>
+  <path fill="url(#d)" d="M0 320C110 342 158 390 246 406S405 414 483 430 581 471 730 490H0Z"/>
+  <path fill="#347d73" d="M1600 234C1474 275 1397 327 1281 323 1150 319 1128 390 1056 392Q993 392 920 418H1600Z"/>
+  <g fill="#287569">
+    <use href="#grove" transform="translate(1526 286) scale(1.14)"/>
+    <use href="#grove" transform="translate(1477 302) scale(.76)"/>
+    <use href="#grove" transform="translate(1428 315) scale(.81)"/>
+    <use href="#grove" transform="translate(46 352) scale(1.28)"/>
+    <use href="#grove" transform="translate(117 390) scale(.77)"/>
+    <use href="#grove" transform="translate(299 424) scale(.62)"/>
+  </g>
+  <g fill="#175f58">
+    <path d="M0 372Q54 371 168 420T489 490H0ZM1600 291Q1556 301 1461 351C1312 430 1136 392 976 443 913 465 826 456 742 490H1600Z"/>
+    <use href="#tree" transform="translate(6 391) scale(1.85)"/>
+    <use href="#grove" transform="translate(69 408) scale(1.12)"/>
+    <use href="#grove" transform="translate(159 453) scale(.79)"/>
+    <use href="#grove" transform="translate(1541 334) scale(1.62)"/>
+    <use href="#tree" transform="translate(1589 312) scale(1.9)"/>
+    <use href="#grove" transform="translate(1462 373) scale(1)"/>
+    <use href="#grove" transform="translate(1389 409) scale(1.18)"/>
+    <use href="#tree" transform="translate(1336 424) scale(.9)"/>
+  </g>
+  <path fill="#104e49" d="M1188 490Q1332 451 1395 448C1478 443 1521 378 1600 364V490Z"/>
+</svg>

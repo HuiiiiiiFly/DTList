@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e6f4f0">
+  <title>DT清单 · 留在桌面一角的 Windows 待办清单</title>
+  <meta name="description" content="一个 121.5 KiB 的 Windows 原生小程序。回车连记，双击收起，未完成的任务自动保留。无需登录，离线可用，自带独立本地备份。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DT清单 · 把待办放在桌面一角">
+  <meta property="og:description" content="Windows 原生桌面清单。单文件 121.5 KiB，无需安装和登录。">
+  <meta property="og:image" content="https://huiiiiiifly.github.io/DTList/assets/cover.png">
+  <meta property="og:url" content="https://huiiiiiifly.github.io/DTList/">
+  <link rel="canonical" href="https://huiiiiiifly.github.io/DTList/">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#start">跳到使用指南</a>
+  <header class="sky" id="top">
+    <nav class="wrap" aria-label="主要导航">
+      <a class="brand" href="#top"><img src="assets/icon.png" width="38" height="38" alt="">DT清单</a>
+      <div class="links"><a href="#start">使用指南</a><a href="#data">性能实测</a><a href="#faq">常见问题</a><a class="repo" href="https://github.com/HuiiiiiiFly/DTList">GitHub <span aria-hidden="true">↗</span></a></div>
+    </nav>
+    <div class="scene" aria-hidden="true">
+      <div class="sun"></div>
+      <svg viewBox="0 0 118 57" fill="none" stroke="#357868" stroke-width="2.6" stroke-linecap="round" aria-hidden="true">
+        <path d="M1 40q9-1 14 7q3-8 15-10M36 24q7 0 10 4q5-7 12-7M88 8q8-2 11 4q4-8 13-9"/>
+      </svg>
+    </div>
+    <div class="wrap hero">
+      <div class="intro">
+        <div class="platform">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 0h7.4v7.4H0zM8.6 0H16v7.4H8.6zM0 8.6h7.4V16H0zM8.6 8.6H16V16H8.6z"/></svg>
+          Windows x64 <i></i> v1.2.0
+        </div>
+        <h1>把待办放在<br><em>桌面一角</em><span>。</span></h1>
+        <p>写下一件事，按回车，接着记下一件。<br>没做完的留到明天，做过的随时能搜到。</p>
+        <div class="actions">
+          <a href="https://github.com/HuiiiiiiFly/DTList/releases/download/v1.2.0/DTList-v1.2.0-windows-x64.exe" class="download">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+            下载 DT清单
+          </a>
+          <a href="https://github.com/HuiiiiiiFly/DTList/releases/tag/v1.2.0" class="release">版本说明 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="fine">单个 EXE · 121.5 KiB · 无需安装</div>
+      </div>
+      <figure class="preview">
+        <img id="widget" src="assets/pine.png" width="595" height="812" alt="松青主题的 DT清单，四条待办，一条已完成">
+        <figcaption class="switch" aria-label="切换主题预览">
+          <button type="button" data-shot="pine" aria-pressed="true" title="松青"><i></i>松青</button>
+          <button type="button" data-shot="lake" aria-pressed="false" title="湖蓝"><i></i>湖蓝</button>
+          <button type="button" data-shot="dusk" aria-pressed="false" title="夜色"><i></i>夜色</button>
+          <button type="button" data-shot="ink" aria-pressed="false" title="极简黑"><i></i>极简黑</button>
+        </figcaption>
+      </figure>
+    </div>
+  </header>
+  <main>
+    <div class="wrap benefits">
+      <section>
+        <svg aria-hidden="true" viewBox="0 0 30 30"><path d="M24 4 6 21m18-17c0 10-4 18-12 18H5v-6C5 8 13 4 24 4ZM12 15h10M5 22l-3 4"/></svg>
+        <h2>轻到可以一直开着</h2>
+        <p>原生 C++ 和 Win32，冷启动工作集约 12–13 MiB。平时只显示小组件，查历史时才打开完整清单。</p>
+      </section>
+      <section>
+        <svg aria-hidden="true" viewBox="0 0 30 30"><rect x="3" y="5" width="24" height="20" rx="4"/><path d="M22 11v5h-9m3-3-3 3 3 3M8 11h.1M8 16h.1"/></svg>
+        <h2>选好字，再回车</h2>
+        <p>中文输入法组字时不会误加任务。提交后光标留在底部，连续录入一整天的计划也不用挪动鼠标。</p>
+      </section>
+      <section>
+        <svg aria-hidden="true" viewBox="0 0 30 30"><path d="M15 3 5 7v6c0 7 4 11 10 14 6-3 10-7 10-14V7l-10-4Z"/><path d="m10 14 3.5 3.5L20 11"/></svg>
+        <h2>断网照常用</h2>
+        <p>不用注册。每次确认修改后，清单和设置都保存在本机。主文件丢失时，启动会尝试从独立副本恢复。</p>
+      </section>
+    </div>
+    <section id="start" class="how">
+      <div class="wrap steps">
+        <div class="tutorial">
+          <div class="kicker">使用指南</div>
+          <h2>忙的时候，双击收起。</h2>
+          <div id="instructions">
+            <details data-image="strip" open>
+              <summary>只留日期和进度</summary>
+              <p>双击顶部日期，清单就收成一条窄栏。再双击一次展开。需要边做边看时，从右上角菜单开启「组件始终置顶」。</p>
+            </details>
+            <details data-image="pine">
+              <summary>记录、标星和完成</summary>
+              <p>点底部输入框，输入计划后按 <kbd>Enter</kbd>。鼠标移到任务上，点星星把重要的事排在前面。点左边圆圈完成，再点一次可恢复。</p>
+            </details>
+            <details data-image="list">
+              <summary>找回上周做过的事</summary>
+              <p>在组件内按 <kbd>Ctrl</kbd> + <kbd>F</kbd>，输入关键词或按「重要」「已完成」筛选。完成记录按日期收好，随时可以导出为文本。</p>
+            </details>
+            <details data-image="preferences">
+              <summary>换个颜色，调个大小</summary>
+              <p>打开「··· → 外观与大小」，选择主题、尺寸和字号。偏爱纯色时选「极简黑」。开启「开机自启动」，下次登录 Windows 就能看见清单。</p>
+            </details>
+          </div>
+        </div>
+        <div class="how-image"><img id="step-shot" src="assets/strip.png" alt="收起后只显示日期和完成进度" width="595" height="126"></div>
+      </div>
+    </section>
+    <section id="data" class="wrap measurements">
+      <div><div class="kicker">性能实测</div><h2>常驻桌面，<br>会用多少内存？</h2>
+        <p>在同一台 Windows 11 电脑上跑了两次测试。表中列出各阶段的进程工作集，包含共享内存。不同输入法、系统和操作会影响结果。</p>
+        <a class="more" href="https://github.com/HuiiiiiiFly/DTList/blob/main/TESTING.md">查看完整记录和复测方法 ↗</a>
+      </div>
+      <div><table><caption>DT清单 v1.2.0 · 测试模式</caption>
+        <thead><tr><th scope="col">测试阶段</th><th scope="col">第一次</th><th scope="col">第二次</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">冷启动</th><td>12.18</td><td>12.58</td></tr>
+          <tr><th scope="row">录入 10 条任务</th><td>28.15</td><td>14.81</td></tr>
+          <tr><th scope="row">切换标星 240 次</th><td>28.41</td><td>15.09</td></tr>
+          <tr><th scope="row">完整清单开关 5 次后</th><td>28.80</td><td>15.22</td></tr>
+        </tbody>
+      </table><small>单位为 MiB。测试环境为 2560 × 1600，缩放 175%。</small></div>
+    </section>
+    <section class="wrap faq" id="faq">
+      <div><div class="kicker">常见问题</div><h2>开始之前</h2></div>
+      <div>
+        <details><summary>下载后怎么用？</summary>
+          <p>把 EXE 放到打算长期使用的目录，双击打开。仅提供 Windows x64 版本，已在 Windows 11 上测试。此版本未进行代码签名。可以在 <a href="https://github.com/HuiiiiiiFly/DTList/releases/tag/v1.2.0">发布页</a> 核对 SHA-256，或按仓库说明自行编译。</p>
+        </details>
+        <details><summary>任务存在哪里？可以迁移吗？</summary>
+          <p>点「··· → 打开数据文件夹」。退出两台电脑上的 DT清单后，将源电脑的 <code>%LOCALAPPDATA%\DTList</code> 复制到目标电脑同一位置。若目标有清单，先另存备份。文件以明文保存，应用不提供云同步。</p>
+        </details>
+        <details><summary>误删、重启或文件损坏怎么办？</summary>
+          <p>误删后立即点「撤销」。已提交的修改会同步到独立副本，删除也会同步。主文件丢失或损坏时，程序会优先尝试恢复最新副本，然后尝试上一版。独立副本与主文件仍在同一台电脑上，重要记录请定期导出到其他位置。</p>
+        </details>
+        <details><summary>如何更新或停止使用？</summary>
+          <p>选「··· → 退出 DT清单」，再用新版 EXE 替换原文件。启用了自启动时，移动程序前先关掉自启动，到新目录打开后重新启用。停止使用时关闭自启动、退出并移除 EXE 即可，清单文件会保留。</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a class="brand" href="#top"><img src="assets/icon.png" width="32" height="32" alt="">DT清单</a><div><a href="https://github.com/HuiiiiiiFly/DTList/issues">反馈问题 ↗</a><a href="https://github.com/HuiiiiiiFly/DTList">GitHub ↗</a></div></div></footer>
+</body>
+</html>
