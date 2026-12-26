@@ -13,8 +13,21 @@ $null = New-Item -ItemType Directory -Force -Path (Split-Path $outputFile -Paren
 
 Push-Location -LiteralPath (Join-Path $PSScriptRoot 'src')
 try {
-    & $compiler rc /fo $resources app.rc
-    if ($LASTEXITCODE) { throw "Resource compilation failed ($LASTEXITCODE)." }
+    # The resource compiler embeds manifest bytes exactly. Use the same line endings
+    # for Git checkouts and GitHub source archives, without editing the source tree.
+    $inputs = Join-Path $PSScriptRoot 'build/resource-input'
+    $null = New-Item -ItemType Directory -Force -Path $inputs
+    Copy-Item -LiteralPath app.rc,dt.ico -Destination $inputs
+    $manifest = [IO.File]::ReadAllText((Join-Path $PSScriptRoot 'src/app.manifest'))
+    $manifest = $manifest -replace '\r?\n', "`r`n"
+    [IO.File]::WriteAllText((Join-Path $inputs 'app.manifest'), $manifest, [Text.UTF8Encoding]::new($false))
+    Push-Location -LiteralPath $inputs
+    try {
+        & $compiler rc /fo $resources app.rc
+        if ($LASTEXITCODE) { throw "Resource compilation failed ($LASTEXITCODE)." }
+    } finally {
+        Pop-Location
+    }
     $options = @(
         'cc', 'dt.cpp', $resources, '-std=c++17', '-target', 'x86_64-windows-gnu',
         '-Os', '-municode', '-Wl,--subsystem,windows', '-fno-exceptions', '-fno-rtti',

@@ -19,6 +19,17 @@ Get-FileHash -LiteralPath '.\build\DT清单.exe' -Algorithm SHA256
 
 脚本会在 `build` 目录生成资源和程序。图标已包含在源码里，只有要重新生成图标时才需要运行 `src\make-icon.ps1`。v1.2.0 的 x64 发布文件为 124,416 字节，等于 121.5 KiB。
 
+### 从源代码复现发布文件
+
+Windows 资源编译器会把清单原样嵌入 EXE。主分支的构建脚本会在构建目录中将 `app.manifest` 统一为 CRLF 换行，保持工作区内的源文件不变。使用 Zig 0.14.1 时，本项目从全新检出目录构建的文件与 v1.2.0 发布版的 SHA-256 相同。
+
+如果使用 GitHub 自动生成的 v1.2.0 标签源码压缩包，里面的旧脚本直接读取源文件。可先在 PowerShell 7 中运行下面两行，再运行 `.\build.ps1`，以免 LF 换行影响二进制校验结果。
+
+```powershell
+$path = (Resolve-Path -LiteralPath '.\src\app.manifest').Path
+[IO.File]::WriteAllText($path, ([IO.File]::ReadAllText($path) -replace '\r?\n', "`r`n"), [Text.UTF8Encoding]::new($false))
+```
+
 ## 运行测试
 
 测试需要图形桌面、Python 3、pywin32 和 Pillow。它们不参与正式程序运行。以下命令使用单独的虚拟环境。
